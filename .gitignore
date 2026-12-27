@@ -1,0 +1,5 @@
+*.sqlite*
+.DS_Store
+*.command
+server.mjs
+.env*

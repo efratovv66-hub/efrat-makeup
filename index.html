@@ -1,0 +1,55 @@
+<!doctype html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>אפרת | איפור כלות, איפור ערב והדבקת ריסים</title>
+<meta name="description" content="גלי את סגנונות האיפור של אפרת למגוון אירועים, מאיפור כלות, איפור ערב ועד הדבקת ריסים.">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body id="home">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M7 14h2m2 0h2m2 0h2M7 17h2m2 0h2"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+</svg>
+<header>
+<button id="menu" aria-label="תפריט" aria-expanded="false">☰</button>
+<a class="logo" href="#home" dir="ltr">EFRAT<small>MAKEUP ARTIST</small></a>
+<nav><a href="#home">בית</a><a href="#services">שירותים</a><button id="gallery">גלריה</button><a href="#about">קצת עליי</a><a href="#faq">שאלות נפוצות</a></nav>
+<button class="primary" data-book><svg><use href="#calendar"/></svg>לקביעת תור</button>
+</header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="label">אפרת · מאפרת מקצועית</div>
+<h1>היופי שלך,<br><span>במגע אישי.</span></h1>
+<p>איפור כלות וערב שמדגיש את מה שאת אוהבת בעצמך,<br>כדי שתרגישי הכי את ברגעים המיוחדים שלך.</p>
+<div class="actions"><button class="primary" data-book><svg><use href="#calendar"/></svg>לקביעת תור</button><a href="#services">לשירותים שלי <svg><use href="#arrow"/></svg></a></div>
+</div>
+</section>
+<section id="services">
+<h2>השירותים שלי</h2><div class="ornament">✧</div>
+<div class="cards"></div>
+<small>התמונות באתר נוצרו בבינה מלאכותית להמחשה בלבד.</small>
+</section>
+<section id="about"><div><h2>נעים להכיר, אני אפרת</h2>
+<p>למדתי איפור כי אני אוהבת לראות איך נגיעה קטנה של צבע משנה את ההרגשה מול המראה. לפני שאני פותחת את תיק האיפור, אני רוצה לשמוע מה את אוהבת, איך את מתאפרת ביום־יום ומה תלבשי לאירוע.</p><p>יחד נבחר את הגוונים, את רמת הכיסוי ואת הדגשים שיתאימו לך.</p>
+<button class="primary" data-book>בואי נקבע <svg><use href="#arrow"/></svg></button></div>
+<div class="photo p3" role="img" aria-label="מברשות איפור וסומק"></div></section>
+<section id="faq"><h2>שאלות נפוצות</h2>
+<details><summary>איך קובעים תור?</summary>בחרי שירות, תאריך ושעה מועדפת והשאירי מספר טלפון. אחזור אלייך לתיאום המחיר, המקום והשעה. התור סופי רק אחרי אישור ממני.</details>
+<details><summary>אפשר לשלוח תמונת השראה?</summary>בשמחה. בשיחת התיאום נוכל לעבור על תמונות שאהבת ולחשוב יחד מה מתאים לך.</details>
+<details><summary>אני מתלבטת איזה שירות לבחור. מה לעשות?</summary>בחרי ״ייעוץ והתאמת איפור״ וכתבי בהערות לאיזה אירוע את מתכוננת ומה ההתלבטות שלך.</details>
+</section></main>
+<footer>EFRAT &nbsp; · &nbsp; MAKEUP ARTIST <button class="primary" data-book>לקביעת תור</button></footer>
+<dialog id="booking" aria-labelledby="title"><button class="close" aria-label="סגירה">×</button>
+<h2 id="title">בקשה לקביעת תור</h2>
+<form><label>שירות<select name="service"></select></label>
+<div class="row"><label>תאריך מועדף<input type="date" required name="date"></label><label>שעה מועדפת<input type="time" required name="time"></label></div>
+<label>שם מלא<input required maxlength="70" name="name" autocomplete="name" pattern=".*\S.*"></label>
+<label>טלפון לחזרה<input type="tel" required maxlength="20" name="phone" autocomplete="tel" placeholder="050-1234567"></label>
+<label>הערות (לא חובה)<textarea maxlength="500" name="notes" placeholder="מיקום האירוע, שעה שבה תרצי להיות מוכנה…"></textarea></label>
+<small>הפרטים יישמרו לצורך תיאום התור. התור ייקבע רק אחרי אישור מאפרת.</small>
+<div role="alert"></div><button class="primary">שליחת בקשה <svg><use href="#arrow"/></svg></button></form>
+<div hidden id="success"><p>הבקשה נשמרה וממתינה לאישור של אפרת.</p><p></p><button class="primary">סיום</button></div></dialog>
+<dialog id="album" aria-label="גלריית השראה"><button class="close" aria-label="סגירה">×</button><div class="photo"></div><h2></h2><small>תמונת השראה שנוצרה בבינה מלאכותית</small><div class="actions"><button aria-label="הקודמת">→</button><button class="primary">בקשת תור</button><button aria-label="הבאה">←</button></div></dialog>
+</body></html>
